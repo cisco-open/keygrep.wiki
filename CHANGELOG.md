@@ -1,0 +1,7 @@
+## June 2025
+
+The "pipify" branch introduces several significant changes:
+
+- Module is now installable (`pip install .`)
+- Identical keys in different formats or with different comments are now collapsed into a single entry in `private.json` and `public.json`. Comments discovered for each key are stored in an array for both public and private keys.
+- The output directory is now a required positional argument.
