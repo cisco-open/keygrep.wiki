@@ -4,7 +4,7 @@ Keygrep performs several cryptographic operations, such as fingerprint calculati
 ### Existing libraries
 I've investigated both [cryptography](https://pypi.org/project/cryptography/) and [paramiko](https://pypi.org/project/paramiko/) to perform Keygrep's cryptographic functions. Unfortunately, DSA key support [is slated for removal](https://cryptography.io/en/latest/hazmat/primitives/asymmetric/serialization/#cryptography.hazmat.primitives.serialization.load_ssh_private_key) from future versions.
 
-A second problem is that OpenSSH formatted keys may embed comment strings in private key blocks. An update is in progress that will preserve this contextual information in Keygrep's report, and it appears that neither paramiko nor cryptography currently have the ability to extract these comments.
+A second problem is that OpenSSH formatted keys may embed comment strings in private key blocks. A feature in the `pipify` branch preserves this contextual information in Keygrep's report, and it appears that neither paramiko nor cryptography currently have the ability to extract these comments.
 
 ### Next steps
 Investigate [openssh-key-parser](https://pypi.org/project/openssh-key-parser/) as an alternative.
